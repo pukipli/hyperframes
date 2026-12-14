@@ -14,7 +14,7 @@ const SKIPPABLE_TAKEN = new Map([
   ["media-use", "1.0.87"],
   ["remotion-to-hyperframes", "1.0.17"],
 ]);
-const OWNER_HANDLE = "heygen-com";
+const OWNER_HANDLE = "pukipli";
 const OWNER = ["--owner", OWNER_HANDLE];
 
 function takenVersion(message) {
